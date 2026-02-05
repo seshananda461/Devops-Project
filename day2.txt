@@ -1,1 +1,1 @@
-Ec2 is Pending
+EC2 is Pending.
